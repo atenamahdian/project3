@@ -1,70 +1,217 @@
 {
     "menu": [
+        { "id": 1, "title": "همه محصولات", "link1": "", "link2": "" },
+        { "id": 2, "title": "موبایل ها", "link1": "", "link2": "" },
+        { "id": 3, "title": "لب تاب ها", "link1": "", "link2": "" },
+        { "id": 4, "title": "الکترونیک", "link1": "", "link2": "" },
+        { "id": 5, "title": "دوربین مداربسته", "link1": "", "link2": "" },
+        { "id": 6, "title": "هدفون", "link1": "", "link2": "" },
+        { "id": 7, "title": "لوازم جانبی", "link1": "", "link2": "" }
+    ],
+    "products": [
         {
             "id": 1,
-            "title": "همه محصولات",
-            "link1": "",
-            "link2": ""
+            "img": "./assets/img/products1.webp",
+            "category": "موبایل",
+            "title": "گوشی موبایل سامسونگ مدل Galaxy A57",
+            "discription": "دو سیم‌کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت - ویتنام",
+            "price": "۲,۷۵۹,۹۰۰",
+            "oldPrice": "۵,۵۱۸,۷۰۰",
+            "badge": "۵۰٪ تخفیف",
+            "badgeColor": "red"
         },
         {
             "id": 2,
-            "title": "موبایل ها",
-            "link1": "",
-            "link2": ""
+            "img": "./assets/img/prodduct2.webp",
+            "category": "هدفون",
+            "title": "هدفون بلوتوثی موزیک آپولو مدل OPE-50",
+            "discription": "مقاوم در برابر رطوبت و عرق",
+            "price": "۲,۶۹۹,۹۹۰",
+            "oldPrice": "۵,۱۰۰,۰۰۰",
+            "badge": "۴۷٪ تخفیف",
+            "badgeColor": "red"
         },
         {
             "id": 3,
-            "title": "لب تاب ها",
-            "link1": "",
-            "link2": ""
+            "img": "./assets/img/product2.webp",
+            "category": "موبایل",
+            "title": "گوشی موبایل سامسونگ مدل Galaxy A07",
+            "discription": "دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
+            "price": "۴۳,۶۵۰,۰۰۰",
+            "oldPrice": "۵۰,۵۱۸,۷۰۰",
+            "badge": "۱۴٪ تخفیف",
+            "badgeColor": "red"
         },
         {
             "id": 4,
-            "title": "الکترونیک",
-            "link1": "",
-            "link2": ""
+            "img": "./assets/img/product4.webp",
+            "category": "هدفون",
+            "title": "هدفون بلوتوثی نویز کنسلینگ",
+            "discription": "نویز کنسلینگ میکروفون (ENC)",
+            "price": "۳,۰۵۰,۰۰۰",
+            "oldPrice": "۳,۳۰۰,۰۰۰",
+            "badge": "۸٪ تخفیف",
+            "badgeColor": "red"
         },
         {
             "id": 5,
-            "title": "دوربین مداربسته",
-            "link1": "",
-            "link2": ""
+            "img": "./assets/img/product5.webp",
+            "category": "لپ‌تاپ",
+            "title": "لپ‌تاپ لنوو مدل IdeaPad 1 15IJL7",
+            "discription": "با پردازنده Celeron N4500، رم DDR4 8GB",
+            "price": "۸۴,۵۰۰,۰۰۰",
+            "oldPrice": "",
+            "badge": "",
+            "badgeColor": ""
         },
         {
             "id": 6,
-            "title": "هدفون",
-            "link1": "",
-            "link2": ""
+            "img": "./assets/img/product6.webp",
+            "category": "موبایل",
+            "title": "گوشی موبایل اپل مدل iPhone 17 Pro Max ZAA",
+            "discription": "تک سیم کارت + eSim ظرفیت 256 گیگابایت و رم 12 گیگابایت",
+            "price": "۶۲۴,۹۹۹,۰۰۰",
+            "oldPrice": "",
+            "badge": "جدید",
+            "badgeColor": "green"
         },
         {
             "id": 7,
-            "title": "لوازم جانبی",
-            "link1": "",
-            "link2": ""
+            "img": "./assets/img/product7.webp",
+            "category": "لوازم جانبی",
+            "title": "کیف کلاسوری دوکس دوکیس مدل MAGI",
+            "discription": "مقاوم در برابر ضربه",
+            "price": "۶,۸۵۰,۰۰۰",
+            "oldPrice": "",
+            "badge": "",
+            "badgeColor": ""
+        },
+        {
+            "id": 8,
+            "img": "./assets/img/product8.webp",
+            "category": "موبایل",
+            "title": "گوشی موبایل اپل مدل iPhone Duo eSIM",
+            "discription": "ظرفیت 512 گیگابایت و رم 12 گیگابایت - بدون کد رجیستری",
+            "price": "۷۷۲,۰۰۰,۰۰۰",
+            "oldPrice": "",
+            "badge": "جدید",
+            "badgeColor": "green"
+        }
+    ],
+    "products2": [
+        {
+            "id": 1,
+            "img": "./assets/img/pro8.png",
+            "category": "موبایل",
+            "title": "گوشی هوشمند سامسونگ گلکسی",
+            "discription": "۱۲ گیگابایت رم، مشکی فانتوم - ۲۵۶ گیگابایت",
+            "price": "۲۵,۰۰۰,۰۰۰",
+            "oldPrice": "۵۰,۰۰۰,۰۰۰",
+            "badge": "۵۰٪ تخفیف",
+            "badgeColor": "red"
+        },
+        {
+            "id": 2,
+            "img": "./assets/img/pro7.png",
+            "category": "هدفون",
+            "title": "هدفون دورگوشی Soundcore Q30",
+            "discription": "هدفون‌هایی با صدای بالا (High-Fidelity)",
+            "price": "۲,۶۹۹,۹۹۰",
+            "oldPrice": "",
+            "badge": "جدید",
+            "badgeColor": "green"
+        },
+        {
+            "id": 3,
+            "img": "./assets/img/pro6.png",
+            "category": "ساعت",
+            "title": "ساعت هوشمند جدید از مجموعه سری ۸",
+            "discription": "بند ورزشی مشکی - استاندارد",
+            "price": "۲,۶۲۵,۰۰۰",
+            "oldPrice": "۳,۵۰۰,۰۰۰",
+            "badge": "۲۵٪ تخفیف",
+            "badgeColor": "red"
+        },
+        {
+            "id": 4,
+            "img": "./assets/img/pro5.png",
+            "category": "ساعت",
+            "title": "ساعت هوشمند مدل T900 Ultra",
+            "discription": "ورزشی، رسمی، روزمره",
+            "price": "۳,۰۵۰,۰۰۰",
+            "oldPrice": "",
+            "badge": "جدید",
+            "badgeColor": "green"
+        },
+        {
+            "id": 5,
+            "img": "./assets/img/pro4.png",
+            "category": "موبایل",
+            "title": "آی‌پد پرو ۱۲.۹ اینچی اپل (نسخه وای‌فای)",
+            "discription": "نمایشگر خیره‌کننده ۱۱ اینچی Liquid Retina XDR",
+            "price": "۶۳,۳۷۵,۰۰۰",
+            "oldPrice": "۸۴,۵۰۰,۰۰۰",
+            "badge": "۲۵٪ تخفیف",
+            "badgeColor": "red"
+        },
+        {
+            "id": 6,
+            "img": "./assets/img/pro3.png",
+            "category": "موبایل",
+            "title": "اپل آیفون ۱۴ (۱۲۸ گیگابایت)",
+            "discription": "نمایشگر ۶.۱ اینچی Super Retina XDR",
+            "price": "۶۲,۹۹۹,۰۰۰",
+            "oldPrice": "",
+            "badge": "جدید",
+            "badgeColor": "green"
+        },
+        {
+            "id": 7,
+            "img": "./assets/img/pro2.png",
+            "category": "هدفون",
+            "title": "ایرپاد ۳ (نمونه کپی باکیفیت)",
+            "discription": "مقاوم در برابر آب",
+            "price": "۶,۸۵۰,۰۰۰",
+            "oldPrice": "",
+            "badge": "جدید",
+            "badgeColor": "green"
+        },
+        {
+            "id": 8,
+            "img": "./assets/img/pro1.png",
+            "category": "موبایل",
+            "title": "گوشی موبایل اپل مدل iPhone 14 CH",
+            "discription": "دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت",
+            "price": "۷۷۲,۰۰۰,۰۰۰",
+            "oldPrice": "",
+            "badge": "",
+            "badgeColor": ""
         }
     ],
     "products3": [
         {
-            "bg":"#E0F6F0",
-            "img":"./assets/img/apple.png",
+            "id": 1,
+            "bg": "#E0F6F0",
+            "btn": "#E0F6F0",
+            "img": "./assets/img/apple.png",
             "title": "پردازش سریع‌تر و غنی‌تر",
-            "discription": "پردازشگر EXPEED 5 که سریع‌تر از EXPEED 4 است.",
-            "btn":"#E0F6F0"
+            "discription": "پردازشگر EXPEED 5 که سریع‌تر از EXPEED 4 است."
         },
         {
-             "bg":"#FFEFDA",
-            "img":"./assets/img/phone-removebg-preview.png",
+            "id": 2,
+            "bg": "#FFEFDA",
+            "btn": "#FFEFDA",
+            "img": "./assets/img/phone-removebg-preview.png",
             "title": "گوشی موبایل شیائومی مدل Redmi 15 4G",
-            "discription": "دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
-            "btn":"#FFEFDA"
+            "discription": "دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت"
         },
         {
-             "bg":"#FDDCDD",
-            "img":"./assets/img/irpad-removebg-preview.png",
-            "title": "هدفون بلوتوثی ریولینک Trarengvba ",
-            "discription": "مقاوم در برابر گرد و غبار",
-            "btn":"#FDDCDD"
-
+            "id": 3,
+            "bg": "#FDDCDD",
+            "btn": "#FDDCDD",
+            "img": "./assets/img/irpad-removebg-preview.png",
+            "title": "هدفون بلوتوثی ریولینک Trarengvba",
+            "discription": "مقاوم در برابر گرد و غبار"
         }
     ]
 }
