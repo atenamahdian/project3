@@ -2561,6 +2561,9 @@
   .border-gray-300 {
     border-color: var(--color-gray-300);
   }
+  .bg-\[\#\#63d0b9\] {
+    background-color: ##63d0b9;
+  }
   .bg-\[\#1A191E\] {
     background-color: #1A191E;
   }
@@ -2986,6 +2989,9 @@
     }
     .hover\:bg-\[\#62D0B6\]:hover {
       background-color: #62D0B6;
+    }
+    .hover\:bg-\[\#d94050\]:hover {
+      background-color: #d94050;
     }
     .hover\:bg-black:hover {
       background-color: var(--color-black);
