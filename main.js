@@ -149,3 +149,26 @@ input.addEventListener("input", (e) => {
 fetchData()
 fetchData1()
 fetchData2()
+
+  document.querySelectorAll('[data-end]').forEach(box => {
+    const end = new Date(box.dataset.end).getTime();
+    const spans = box.querySelectorAll('.countdown > span');
+
+    function tick() {
+      const diff = Math.max(0, Math.floor((end - Date.now()) / 1000));
+      const v = [
+        Math.floor(diff / 86400),
+        Math.floor((diff % 86400) / 3600),
+        Math.floor((diff % 3600) / 60),
+        diff % 60
+      ];
+      spans.forEach((s, i) => {
+        s.style.setProperty('--value', v[i]);
+        s.setAttribute('aria-label', v[i]);
+        s.textContent = v[i];
+      });
+    }
+
+    tick();
+    setInterval(tick, 1000);
+  });
