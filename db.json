@@ -1,12 +1,47 @@
 {
     "menu": [
-        { "id": 1, "title": "همه محصولات", "link1": "", "link2": "" },
-        { "id": 2, "title": "موبایل ها", "link1": "", "link2": "" },
-        { "id": 3, "title": "لب تاب ها", "link1": "", "link2": "" },
-        { "id": 4, "title": "الکترونیک", "link1": "", "link2": "" },
-        { "id": 5, "title": "کنسول بازی", "link1": "", "link2": "" },
-        { "id": 6, "title": "هدفون", "link1": "", "link2": "" },
-        { "id": 7, "title": "لوازم جانبی", "link1": "", "link2": "" }
+        {
+            "id": 1,
+            "title": "همه محصولات",
+            "link1": "",
+            "link2": ""
+        },
+        {
+            "id": 2,
+            "title": "موبایل ها",
+            "link1": "",
+            "link2": ""
+        },
+        {
+            "id": 3,
+            "title": "لب تاب ها",
+            "link1": "",
+            "link2": ""
+        },
+        {
+            "id": 4,
+            "title": "الکترونیک",
+            "link1": "",
+            "link2": ""
+        },
+        {
+            "id": 5,
+            "title": "کنسول بازی",
+            "link1": "",
+            "link2": ""
+        },
+        {
+            "id": 6,
+            "title": "هدفون",
+            "link1": "",
+            "link2": ""
+        },
+        {
+            "id": 7,
+            "title": "لوازم جانبی",
+            "link1": "",
+            "link2": ""
+        }
     ],
     "products": [
         {
@@ -213,5 +248,77 @@
             "title": "هدفون بلوتوثی ریولینک Trarengvba",
             "discription": "مقاوم در برابر گرد و غبار"
         }
-    ]
+    ],
+    "products4cardi": [
+        {
+            "id": 1,
+            "img": "./assets/img/phone1.webp",
+            "category": "موبایل",
+            "title": "گوشی موبایل شیائومی مدل Redmi Note 14s ",
+            "discription": "دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
+            "price": "۸۴,۲۹۹,۰۰۰",
+            "oldPrice": "۸۸,۳۵۷,۱۰۰",
+            "badge": "۵٪ تخفیف",
+            "badgeColor": "red"
+        },
+        {           
+            "id": 2,
+            "img": "./assets/img/redhedphone.webp",
+            "category": "هدفون",
+            "title": "هدفون بلوتوثی P47",
+            "discription": "با بلوتوث 5.0، میکروفون، پشتیبانی از کارت حافظه",
+            "price": "۴۳۸,۸۶۰",
+            "oldPrice": "",
+            "badge": "جدید",
+            "badgeColor": "green"
+},
+        {
+            "id": 3,
+            "img": "./assets/img/phone1.webp",
+            "category": "موبایل",
+            "title": "گوشی موبایل شیائومی مدل Redmi Note 17 4G ",
+            "discription": "دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
+            "price": "۸۶,۵۹۹,۰۰۰",
+            "oldPrice": "۹۴,۵۰۰,۰۰۰",
+            "badge": "۸٪ تخفیف",
+            "badgeColor": "red"
+        },
+
+{            "id": 4,
+            "img": "./assets/img/bluehedphone.webp",
+            "category": "هدفون",
+            "title": "هدفون بلوتوثی مدل P9",
+            "discription": "درگاه شارژ USB Type-C، دارای کلیدهای کنترل پخش موسیقی و تماس‌",
+            "price": "۹۹۰,۰۰۰",
+            "oldPrice": "",
+            "badge": "جدید",
+            "badgeColor": "green"
+}
+    ],
+    "deals":[
+    {
+        "id": 1,
+        "img": "./assets/img/soni.webp",
+        "category": "کنسول بازی",
+        "title": "کنسول بازی سونی مدل PlayStation 5 Slim",
+        "discription": "ظرفیت 1 ترابایت ریجن CFI-2116 اروپا",
+        "rating": 4.5,
+        "price": "۲۴۹,۷۰۰,۰۰۰",
+        "oldPrice": "۲۰۹,۰۰۰,۰۰۰",
+        "badge": "۲۵٪ تخفیف",
+        "end": "2026-12-25T00:00:00"
+    },
+    {
+        "id": 2,
+        "img": "./assets/img/irpadands.webp",
+        "category": "ساعت",
+        "title": "ساعت هوشمند 46 میلی‌متری مدل NX50 PODS",
+        "discription": "با بند سیلیکونی به همراه هدفون بلوتوثی",
+        "rating": 4.5,
+        "price": "۳,۵۸۰,۰۰۰",
+        "oldPrice": "۹,۵۰۰,۰۰۰",
+        "badge": "۶۲٪ تخفیف",
+        "end": "2026-12-31T00:00:00"
+    }
+]
 }

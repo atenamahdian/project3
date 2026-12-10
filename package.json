@@ -22,6 +22,7 @@
     "is-extglob": "^2.1.1",
     "is-glob": "^4.0.3",
     "jiti": "^2.7.0",
+    "jquery": "^4.1.0",
     "json-server": "^1.0.0-beta.15",
     "json5": "^2.2.3",
     "lightningcss": "^1.33.0",
@@ -47,7 +48,6 @@
     "type-fest": "^5.10.0",
     "vanilla-calendar-pro": "^3.4.0"
   },
-  "devDependencies": {},
   "scripts": {
     "server": "json-server --watch db.json"
   },

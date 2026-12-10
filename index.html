@@ -8,11 +8,20 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <link rel="stylesheet" href="./src/output.css">
+    <script>
+        (function () {
+            try {
+                document.documentElement.setAttribute("data-theme", localStorage.getItem("theme") || "light");
+            } catch (e) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
 </head>
 
-<body dir="rtl">
+<body dir="rtl" class="dark:bg-[#121317] dark:text-gray-200">
     <!-- start submenu -->
-    <div class="menucontainer w-full h-12.5 bg-[#f8f8f8] flex items-center justify-around">
+    <div class="menucontainer w-full h-12.5 bg-[#f8f8f8] dark:bg-[#23242a] flex items-center justify-around">
         <div class="right ">
             <div class="flex items-center gap-4 text-gray-400">
 
@@ -37,18 +46,39 @@
         <div class="left">
             <nav class="flex items-center">
                 <ul class=" flex items-center justify-evenly gap-5">
-                    <li class="pl-4 border-l border-gray-300 text-gray-500 text-[14px]"><a href="">موارد دلخواه</a></li>
-                    <li class="pl-4 border-l border-gray-300 text-gray-500 text-[14px]"><a href="">تعویض یا مرجوع</a>
+                    <li class="pl-4 border-l border-gray-300 dark:border-gray-600 text-gray-500 dark:text-gray-400 text-[14px]"><a href="">موارد دلخواه</a></li>
+                    <li class="pl-4 border-l border-gray-300 dark:border-gray-600 text-gray-500 dark:text-gray-400 text-[14px]"><a href="">تعویض یا مرجوع</a>
                     </li>
-                    <li class="text-gray-500 text-[14px]"><a href="">تماس با ما</a></li>
+                    <li class="text-gray-500 dark:text-gray-400 text-[14px]"><a href="">تماس با ما</a></li>
                 </ul>
             </nav>
         </div>
     </div>
     <!-- end submenu -->
-    <div class="">
-        <input type="text" placeholder="جست و جو..." class="search">
+    <!-- start topbar -->
+    <div class="mx-auto grid w-full max-w-7xl grid-cols-3 items-center gap-4 px-4 py-4">
+
+        <div class="flex items-center justify-start">
+            <button type="button" aria-label="تغییر تم" title="تغییر تم"
+                class="js-theme grid h-10 w-10 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
+                <i class="bi bi-moon-stars-fill"></i>
+            </button>
+        </div>
+
+        <div class="relative">
+            <input type="text" placeholder="جست و جو..."
+                class="search h-10 w-full rounded-md border border-gray-200 dark:border-gray-700 bg-[#f8f8f8] dark:bg-[#23242a] pe-4 ps-10 text-sm outline-none focus:border-[#62D0B6]">
+            <i class="bi bi-search absolute start-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+        </div>
+
+        <div class="flex items-center justify-end gap-3">
+            <span class="text-sm font-medium text-gray-800 dark:text-gray-200">علی رضایی</span>
+            <img src="./assets/img/Ellipse 1.png" alt="پروفایل"
+                class="h-10 w-10 rounded-full border border-gray-200 dark:border-gray-700 object-cover">
+        </div>
+
     </div>
+    <!-- end topbar -->
     <!-- start hiro -->
     <div class="swiper heroSwiper" dir="rtl">
         <div class="navbar relative z-50 justify-center bg-[#1A191E] text-white shadow-sm"></div>
@@ -119,35 +149,35 @@
     <div class="stats flex justify-between gap-5 my-10 mx-auto w-full max-w-7xl px-4 bg-transparent ">
 
         <div
-            class="stat flex flex-1 items-center gap-4 px-6 py-6 bg-white border border-gray-200 rounded-none shadow-none">
+            class="stat flex flex-1 items-center gap-4 px-6 py-6 bg-white dark:bg-[#1b1c21] border border-gray-200 dark:border-gray-700 rounded-none shadow-none">
             <div class="stat-figure">
                 <img src="./assets/img/icon (1).png" alt="محصولات تضمینی" class="h-12 w-12 object-contain">
             </div>
             <div>
-                <h1 class="stat-title text-base font-bold text-gray-800 opacity-100">محصولات تضمینی</اclass=>
-                    <h5 class="stat-desc text-sm text-gray-500">پرداخت امن، اقساط تا ۱۲ ماه</h5>
+                <h1 class="stat-title text-base font-bold text-gray-800 dark:text-gray-200 opacity-100">محصولات تضمینی</h1>
+                    <h5 class="stat-desc text-sm text-gray-500 dark:text-gray-400">پرداخت امن، اقساط تا ۱۲ ماه</h5>
             </div>
         </div>
 
         <div
-            class="stat flex flex-1 items-center gap-4 px-6 py-6 bg-white border border-gray-200 rounded-none shadow-none">
+            class="stat flex flex-1 items-center gap-4 px-6 py-6 bg-white dark:bg-[#1b1c21] border border-gray-200 dark:border-gray-700 rounded-none shadow-none">
             <div class="stat-figure">
                 <img src="./assets/img/Return_1_.png" alt="ارسال رایگان" class="h-12 w-12 object-contain">
             </div>
             <div>
-                <h1 class="stat-title text-base font-bold text-gray-800 opacity-100">ارسال رایگان</h1>
-                <h5 class="stat-desc text-sm text-gray-500">پرداخت امن، اقساط تا ۱۲ ماه</h5>
+                <h1 class="stat-title text-base font-bold text-gray-800 dark:text-gray-200 opacity-100">ارسال رایگان</h1>
+                <h5 class="stat-desc text-sm text-gray-500 dark:text-gray-400">پرداخت امن، اقساط تا ۱۲ ماه</h5>
             </div>
         </div>
 
         <div
-            class="stat flex flex-1 items-center gap-4 px-6 py-6 bg-white border border-gray-200 rounded-none shadow-none">
+            class="stat flex flex-1 items-center gap-4 px-6 py-6 bg-white dark:bg-[#1b1c21] border border-gray-200 dark:border-gray-700 rounded-none shadow-none">
             <div class="stat-figure">
                 <img src="./assets/img/Credit_Card.png" alt="پرداخت امن" class="h-12 w-12 object-contain">
             </div>
             <div>
-                <h1 class="stat-title text-base font-bold text-gray-800 opacity-100">پرداخت امن</h1>
-                <h5 class="stat-desc text-sm text-gray-500">پرداخت امن، اقساط تا ۱۲ ماه</h5>
+                <h1 class="stat-title text-base font-bold text-gray-800 dark:text-gray-200 opacity-100">پرداخت امن</h1>
+                <h5 class="stat-desc text-sm text-gray-500 dark:text-gray-400">پرداخت امن، اقساط تا ۱۲ ماه</h5>
             </div>
         </div>
 
@@ -163,8 +193,8 @@
     <div class="mx-auto max-w-7xl px-4 py-10 mt-10">
         <div class="mb-6 flex items-start justify-between">
             <div>
-                <h3 class="text-2xl font-bold text-gray-900">محصولات ویژه</h3>
-                <h6 class="mt-1 text-sm text-gray-500">تازه‌ترین محصولات ویژه اضافه‌شده را ببینید</h6>
+                <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-50">محصولات ویژه</h3>
+                <h6 class="mt-1 text-sm text-gray-500 dark:text-gray-400">تازه‌ترین محصولات ویژه اضافه‌شده را ببینید</h6>
             </div>
             <a href="#"
                 class="flex items-center gap-1 rounded-md border border-[#62D0B6] px-4 py-2 text-sm text-[#62D0B6]">
@@ -201,8 +231,8 @@
 
         <div class="mb-8 flex items-start justify-between">
             <div>
-                <div class="text-[23px] font-bold text-gray-900">خرید بر اساس دسته‌بندی</div>
-                <div class="mt-1 text-[16px] text-gray-500">تازه‌ترین محصولات ویژه اضافه‌شده را ببینید</div>
+                <div class="text-[23px] font-bold text-gray-900 dark:text-gray-50">خرید بر اساس دسته‌بندی</div>
+                <div class="mt-1 text-[16px] text-gray-500 dark:text-gray-400">تازه‌ترین محصولات ویژه اضافه‌شده را ببینید</div>
             </div>
             <a href="#"
                 class="flex items-center gap-1 rounded-md border border-[#62D0B6] px-4 py-2 text-sm text-[#62D0B6] hover:bg-[#62D0B6] hover:text-white">
@@ -214,62 +244,62 @@
         <div class="flex flex-wrap justify-between gap-y-8">
 
             <a href="#" class="flex w-1/3 flex-col items-center gap-3 sm:w-1/4 lg:w-[14.28%]">
-                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100">
+                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100 dark:bg-[#26272d]">
                     <img src="./assets/img/Image (4).png" alt="ایرپاد" class="w-3/5">
                 </div>
                 <div class="text-center">
-                    <div class="text-base font-medium text-gray-900">ایرپاد</div>
-                    <div class="text-sm text-gray-500">۱۵۰ محصول</div>
+                    <div class="text-base font-medium text-gray-900 dark:text-gray-50">ایرپاد</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">۱۵۰ محصول</div>
                 </div>
             </a>
 
             <a href="#" class="flex w-1/3 flex-col items-center gap-3 sm:w-1/4 lg:w-[14.28%]">
-                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100">
+                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100 dark:bg-[#26272d]">
                     <img src="./assets/img/Image (3).png" alt="مانیتور" class="w-3/5">
                 </div>
                 <div class="text-center">
-                    <div class="text-base font-medium text-gray-900">مانیتور</div>
-                    <div class="text-sm text-gray-500">۱۵۰ محصول</div>
+                    <div class="text-base font-medium text-gray-900 dark:text-gray-50">مانیتور</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">۱۵۰ محصول</div>
                 </div>
             </a>
 
             <a href="#" class="flex w-1/3 flex-col items-center gap-3 sm:w-1/4 lg:w-[14.28%]">
-                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100">
+                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100 dark:bg-[#26272d]">
                     <img src="./assets/img/Imagee (3).png" alt="موبایل و تبلت" class="w-3/5">
                 </div>
                 <div class="text-center">
-                    <div class="text-base font-medium text-gray-900">موبایل و تبلت</div>
-                    <div class="text-sm text-gray-500">۱۵۰ محصول</div>
+                    <div class="text-base font-medium text-gray-900 dark:text-gray-50">موبایل و تبلت</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">۱۵۰ محصول</div>
                 </div>
             </a>
 
             <a href="#" class="flex w-1/3 flex-col items-center gap-3 sm:w-1/4 lg:w-[14.28%]">
-                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100">
+                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100 dark:bg-[#26272d]">
                     <img src="./assets/img/saat.png" alt="ساعت هوشمند" class="w-3/5">
                 </div>
                 <div class="text-center">
-                    <div class="text-base font-medium text-gray-900">ساعت هوشمند</div>
-                    <div class="text-sm text-gray-500">۱۵۰ محصول</div>
+                    <div class="text-base font-medium text-gray-900 dark:text-gray-50">ساعت هوشمند</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">۱۵۰ محصول</div>
                 </div>
             </a>
 
             <a href="#" class="flex w-1/3 flex-col items-center gap-3 sm:w-1/4 lg:w-[14.28%]">
-                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100">
+                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100 dark:bg-[#26272d]">
                     <img src="./assets/img/Image (5).png" alt="هدفون" class="w-3/5">
                 </div>
                 <div class="text-center">
-                    <div class="text-base font-medium text-gray-900">هدفون</div>
-                    <div class="text-sm text-gray-500">۱۵۰ محصول</div>
+                    <div class="text-base font-medium text-gray-900 dark:text-gray-50">هدفون</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">۱۵۰ محصول</div>
                 </div>
             </a>
 
             <a href="#" class="flex w-1/3 flex-col items-center gap-3 sm:w-1/4 lg:w-[14.28%]">
-                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100">
+                <div class="flex h-34 w-34 items-center justify-center rounded-full bg-gray-100 dark:bg-[#26272d]">
                     <img src="./assets/img/Image (6).png" alt="لپ‌تاپ" class="w-3/5">
                 </div>
                 <div class="text-center">
-                    <div class="text-base font-medium text-gray-900">لپ‌تاپ</div>
-                    <div class="text-sm text-gray-500">۱۵۰ محصول</div>
+                    <div class="text-base font-medium text-gray-900 dark:text-gray-50">لپ‌تاپ</div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">۱۵۰ محصول</div>
                 </div>
             </a>
 
@@ -293,8 +323,8 @@
 
         <div class="mb-6 flex items-start justify-between">
             <div>
-                <div class="text-2xl font-bold text-gray-900">تخفیف‌های رو به پایان</div>
-                <div class="mt-1 text-sm text-gray-500">تازه‌ترین محصولات ویژه اضافه‌شده را ببینید</div>
+                <div class="text-2xl font-bold text-gray-900 dark:text-gray-50">تخفیف‌های رو به پایان</div>
+                <div class="mt-1 text-sm text-gray-500 dark:text-gray-400">تازه‌ترین محصولات ویژه اضافه‌شده را ببینید</div>
             </div>
             <a href="#"
                 class="flex items-center gap-1 rounded-md border border-[#62D0B6] px-4 py-2 text-sm text-[#62D0B6] hover:bg-[#62D0B6] hover:text-white">
@@ -303,166 +333,30 @@
             </a>
         </div>
         <section class="max-w-6xl mx-auto px-4 py-6">
-            <div class="flex flex-col md:flex-row gap-6">
-                <article
-                    class="w-full md:w-auto md:flex-1 min-w-0 rounded-md mb-20 border-2 border-[#63d0b9] bg-white p-4">
-                    <div class="flex gap-4">
-                        <div class="relative shrink-0 w-28 sm:w-36">
-                            <span
-                                class="absolute top-0 inset-s-0 z-10 rounded bg-[#f0505f] px-2 py-1 text-xs text-white">۲۵٪
-                                تخفیف</span>
-                            <img src="./assets/img/soni.webp" alt="کنسول بازی"
-                                class="mt-8 h-auto w-full object-contain">
-                        </div>
-                        <div class="min-w-0 flex-1">
-                            <a href="#" class="text-xs text-[#63d0b9]">کنسول بازی</a>
-                            <h3 class="mt-1 text-base font-bold text-gray-900">کنسول بازی سونی مدل PlayStation 5 Slim
-                            </h3>
-                            <p class="mt-2 text-sm text-gray-700">ظرفیت 1 ترابایت ریجن CFI-2116 اروپا</p>
-                            <div class="mt-2 flex items-center gap-1 text-xs text-gray-400">
-                                <span class="tracking-tighter text-yellow-400">★★★★<span
-                                        class="text-gray-300">★</span></span>
-                                <span>(۴.۵)</span>
-                            </div>
-                            <div class="mt-2 flex items-center gap-3">
-                                <span class="font-bold text-[#f0505f]">۲۴۹,۷۰۰,۰۰۰ تومان</span>
-                                <del class="text-xs text-gray-400">۲۰۹,۰۰۰,۰۰۰ تومان</del>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="mt-4 flex items-center justify-center" id="timer-slot-1" data-end="2026-12-25T00:00:00">
-                        <div class="grid auto-cols-max grid-flow-col gap-5 text-center">
-                            <div class="bg-[#f8f8f8] rounded-box text-black flex flex-col p-2">
-                                <span class="countdown font-mono text-4xl h-7.5 ">
-                                    <span style="--value:15;" aria-live="polite" aria-label="15">15</span>
-                                </span>
-                                روز
-                            </div>
-                            <div class="bg-[#f8f8f8] rounded-box text-black flex flex-col p-2">
-                                <span class="countdown font-mono text-4xl h-7.5">
-                                    <span style="--value:10;" aria-live="polite" aria-label="10">10</span>
-                                </span>
-                                ساعت
-                            </div>
-                            <div class="bg-[#f8f8f8] rounded-box  text-black flex flex-col p-2">
-                                <span class="countdown font-mono text-4xl h-7.5">
-                                    <span style="--value:24;" aria-live="polite" aria-label="24">24</span>
-                                </span>
-                                دقیقه
-                            </div>
-                            <div class="bg-[#f8f8f8] rounded-box text-black flex flex-col p-2">
-                                <span class="countdown font-mono text-4xl h-7.5">
-                                    <span style="--value:59;" aria-live="polite" aria-label="59">59</span>
-                                </span>
-                                ثانیه
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="mt-4 flex gap-2">
-                        <button type="button" aria-label="افزودن به علاقه‌مندی‌ها"
-                            class="flex h-11 w-11 shrink-0 items-center justify-center rounded border border-gray-200 bg-white text-gray-500 hover:text-[#f0505f]">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
-                                stroke="currentColor" stroke-width="1.5">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                            </svg>
-                        </button>
-                        <button type="button"
-                            class="flex h-11 flex-1 items-center justify-center gap-2 rounded bg-[#63d0b9] text-sm font-medium text-white hover:opacity-90">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
-                                stroke="currentColor" stroke-width="2">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.3 2.3c-.6.6-.2 1.7.7 1.7H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-                            </svg>
-                            افزودن به سبد خرید
-                        </button>
-                    </div>
-                </article>
-
-                <article
-                    class="w-full md:w-auto md:flex-1 min-w-0 rounded-md mb-20 border-2 border-[#63d0b9] bg-white p-4">
-                    <div class="flex gap-4">
-                        <div class="relative shrink-0 w-28 sm:w-36">
-                            <span
-                                class="absolute top-0 inset-s-0 z-10 rounded bg-[#f0505f] px-2 py-1 text-xs text-white">۶۲٪
-                                تخفیف</span>
-                            <img src="./assets/img/irpadands.webp" alt="ایرپاد و ساعت"
-                                class="mt-8 h-auto w-full object-contain">
-                        </div>
-                        <div class="min-w-0 flex-1">
-                            <a href="#" class="text-xs text-[#63d0b9]">ساعت</a>
-                            <h3 class="mt-1 text-base font-bold text-gray-900">ساعت هوشمند 46 میلی‌متری مدل NX50 PODS
-                            </h3>
-                            <p class="mt-2 text-sm text-gray-700">با بند سیلیکونی به همراه هدفون بلوتوثی</p>
-                            <div class="mt-2 flex items-center gap-1 text-xs text-gray-400">
-                                <span class="tracking-tighter text-yellow-400">★★★★<span
-                                        class="text-gray-300">★</span></span>
-                                <span>(۴.۵)</span>
-                            </div>
-                            <div class="mt-2 flex items-center gap-3">
-                                <span class="font-bold text-[#f0505f]">۳,۵۸۰,۰۰ تومان</span>
-                                <del class="text-xs text-gray-400">۹,۵۰۰,۰۰۰ تومان</del>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="mt-4 flex items-center justify-center" id="timer-slot-1" data-end="2026-12-25T00:00:00">
-                        <div class="grid auto-cols-max grid-flow-col gap-5 text-center">
-                            <div class="bg-[#f8f8f8] rounded-box text-black flex flex-col p-2">
-                                <span class="countdown font-mono text-4xl h-7.5 ">
-                                    <span style="--value:15;" aria-live="polite" aria-label="15">15</span>
-                                </span>
-                                روز
-                            </div>
-                            <div class="bg-[#f8f8f8] rounded-box text-black flex flex-col p-2">
-                                <span class="countdown font-mono text-4xl h-7.5">
-                                    <span style="--value:10;" aria-live="polite" aria-label="10">10</span>
-                                </span>
-                                ساعت
-                            </div>
-                            <div class="bg-[#f8f8f8] rounded-box  text-black flex flex-col p-2">
-                                <span class="countdown font-mono text-4xl h-7.5">
-                                    <span style="--value:24;" aria-live="polite" aria-label="24">24</span>
-                                </span>
-                                دقیقه
-                            </div>
-                            <div class="bg-[#f8f8f8] rounded-box text-black flex flex-col p-2">
-                                <span class="countdown font-mono text-4xl h-7.5">
-                                    <span style="--value:59;" aria-live="polite" aria-label="59">59</span>
-                                </span>
-                                ثانیه
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="mt-4 flex gap-2">
-                        <button type="button" aria-label="افزودن به علاقه‌مندی‌ها"
-                            class="flex h-11 w-11 shrink-0 items-center justify-center rounded border border-gray-200 bg-white text-gray-500 hover:text-[#f0505f]">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
-                                stroke="currentColor" stroke-width="1.5">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-                            </svg>
-                        </button>
-                        <button type="button"
-                            class="flex h-11 flex-1 items-center justify-center gap-2 rounded bg-[#63d0b9] text-sm font-medium text-white hover:opacity-90">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
-                                stroke="currentColor" stroke-width="2">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.3 2.3c-.6.6-.2 1.7.7 1.7H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-                            </svg>
-                            افزودن به سبد خرید
-                        </button>
-                    </div>
-                </article>
-            </div>
+            <div class="dealscontainer flex flex-col md:flex-row gap-6"></div>
         </section>
     </div>
-    <!-- start cardcontainer2 -->
-    <div class="cardcontainer2  mx-auto flex justify-center items-center gap-4">
+    <!-- start carcontainer4cardi -->
+     <div class="w-full bg-[#f8f8f8]">
+    <div class="mx-auto max-w-7xl px-4 py-10">
+        <div class="mb-6 flex items-start justify-between">
+            <div>
+                <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-50">محصولات پرفروش</h3>
+                <h6 class="mt-1 text-sm text-gray-500 dark:text-gray-400">پرفروش‌ترین محصولات فروشگاه را ببینید</h6>
+            </div>
+            <a href="#"
+                class="flex items-center gap-1 rounded-md border border-[#62D0B6] px-4 py-2 text-sm text-[#62D0B6]">
+                مشاهده همه
+                <i class="bi bi-chevron-left"></i>
+            </a>
+        </div>
+        <div class="products4cardi flex flex-wrap gap-4"></div>
     </div>
+    </div>
+    <!-- end carcontainer4cardi -->
+
+    <!-- start cardcontainer2 -->
+    <div class="cardcontainer2 mx-auto flex justify-center items-center gap-5 mt-12.5"></div>
     <!-- end cardcontainer2 -->
     <!-- start hiro3 -->
     <div class="hero min-h-125 mt-20  " style="background-image: url(./assets/img/hiro3.png);">
@@ -482,8 +376,8 @@
     <div class="mx-auto max-w-7xl px-4 py-10 mt-10">
         <div class="mb-6 flex items-start justify-between">
             <div>
-                <h3 class="text-2xl font-bold text-gray-900">محصولات ویژه</h3>
-                <h6 class="mt-1 text-sm text-gray-500">جدیدترین محصولات ویژه‌ای را که به‌تازگی اضافه شده‌اند،
+                <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-50">محصولات ویژه</h3>
+                <h6 class="mt-1 text-sm text-gray-500 dark:text-gray-400">جدیدترین محصولات ویژه‌ای را که به‌تازگی اضافه شده‌اند،
                     خریداری
                     کنید.</h6>
             </div>
@@ -502,16 +396,16 @@
     <div class="mx-auto mt-10 max-w-7xl px-4 py-10" dir="rtl">
         <div class="mb-6 flex items-start justify-between">
             <div>
-                <h3 class="text-2xl font-bold text-gray-900">نظرات مشتریان</h3>
-                <h6 class="mt-1 text-sm text-gray-500">تجربه‌ی خریداران ما را از نزدیک بخوانید</h6>
+                <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-50">نظرات مشتریان</h3>
+                <h6 class="mt-1 text-sm text-gray-500 dark:text-gray-400">تجربه‌ی خریداران ما را از نزدیک بخوانید</h6>
             </div>
             <div class="flex gap-2">
                 <button type="button" aria-label="قبلی"
-                    class="grid h-9 w-9 place-items-center rounded-full border border-gray-200 text-gray-500 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
+                    class="grid h-9 w-9 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
                     <i class="bi bi-chevron-right"></i>
                 </button>
                 <button type="button" aria-label="بعدی"
-                    class="grid h-9 w-9 place-items-center rounded-full border border-gray-200 text-gray-500 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
+                    class="grid h-9 w-9 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
                     <i class="bi bi-chevron-left"></i>
                 </button>
             </div>
@@ -521,15 +415,15 @@
 
             <!-- نظر 1 -->
             <div
-                class="flex w-full flex-col gap-3 rounded-md border border-gray-200 bg-white p-5 sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]">
+                class="flex w-full flex-col gap-3 rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] p-5 sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]">
                 <div class="flex items-center justify-between flex-row-reverse">
-                    <i class="bi bi-quote text-5xl leading-none text-gray-200"></i>
+                    <i class="bi bi-quote text-5xl leading-none text-gray-200 dark:text-gray-700"></i>
                     <div class="flex gap-0.5 text-sm text-yellow-400">
                         <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                             class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
                 </div>
-                <p class="text-[13px] leading-7 text-gray-600">
+                <p class="text-[13px] leading-7 text-gray-600 dark:text-gray-400">
                     گوشی را دو روز بعد از سفارش تحویل گرفتم. بسته‌بندی سالم بود و همه‌چیز دقیقاً مطابق توضیحات
                     سایت بود.
                     قیمت هم نسبت به بازار واقعاً مناسب‌تر بود.
@@ -537,17 +431,17 @@
                 <div class="mt-auto flex items-center gap-3 pt-2">
                     <img src="./assets/img/Ellipse 1.png" alt="">
                     <div>
-                        <p class="text-[13px] font-bold text-gray-900">علی رضایی</p>
-                        <p class="text-[11px] text-gray-500">خریدار موبایل</p>
+                        <p class="text-[13px] font-bold text-gray-900 dark:text-gray-50">علی رضایی</p>
+                        <p class="text-[11px] text-gray-500 dark:text-gray-400">خریدار موبایل</p>
                     </div>
                 </div>
             </div>
 
             <!-- نظر 2 -->
             <div
-                class="flex w-full flex-col gap-3 rounded-md border border-gray-200 bg-white p-5 sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]">
+                class="flex w-full flex-col gap-3 rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] p-5 sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]">
                 <div class="flex items-center justify-between flex-row-reverse">
-                    <i class="bi bi-quote text-5xl leading-none text-gray-200"></i>
+                    <i class="bi bi-quote text-5xl leading-none text-gray-200 dark:text-gray-700"></i>
                     <div class="flex gap-0.5 text-sm text-yellow-400">
                         <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                             class="bi bi-star-fill"></i><i class="bi bi-star"></i>
@@ -555,7 +449,7 @@
                 </div>
 
 
-                <p class="text-[13px] leading-7 text-gray-600">
+                <p class="text-[13px] leading-7 text-gray-600 dark:text-gray-400">
                     برای کار طراحی یک لپ‌تاپ لازم داشتم و کارشناس فروشگاه خیلی خوب راهنمایی‌ام کرد. پشتیبانی بعد
                     از خرید
                     هم سریع و محترمانه بود.
@@ -563,23 +457,23 @@
                 <div class="mt-auto flex items-center gap-3 pt-2">
                     <img src="./assets/img/Ellipse 2.png" alt="">
                     <div>
-                        <p class="text-[13px] font-bold text-gray-900">مریم احمدی</p>
-                        <p class="text-[11px] text-gray-500">طراح گرافیک</p>
+                        <p class="text-[13px] font-bold text-gray-900 dark:text-gray-50">مریم احمدی</p>
+                        <p class="text-[11px] text-gray-500 dark:text-gray-400">طراح گرافیک</p>
                     </div>
                 </div>
             </div>
 
             <!-- نظر 3 -->
             <div
-                class="flex w-full flex-col gap-3 rounded-md border border-gray-200 bg-white p-5 sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]">
+                class="flex w-full flex-col gap-3 rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] p-5 sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)]">
                 <div class="flex items-center justify-between flex-row-reverse">
-                    <i class="bi bi-quote text-5xl leading-none text-gray-200"></i>
+                    <i class="bi bi-quote text-5xl leading-none text-gray-200 dark:text-gray-700"></i>
                     <div class="flex gap-0.5 text-sm text-yellow-400">
                         <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
                             class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                     </div>
                 </div>
-                <p class="text-[13px] leading-7 text-gray-600">
+                <p class="text-[13px] leading-7 text-gray-600 dark:text-gray-400">
                     هدفون و دوربین مداربسته را از همین فروشگاه خریدم. کیفیت صدا عالیه و نصب دوربین هم خیلی راحت
                     بود.
                     حتماً دوباره خرید می‌کنم.
@@ -587,8 +481,8 @@
                 <div class="mt-auto flex items-center gap-3 pt-2">
                     <img src="./assets/img/Ellipse 3.png" alt="">
                     <div>
-                        <p class="text-[13px] font-bold text-gray-900">سینا کریمی</p>
-                        <p class="text-[11px] text-gray-500">برنامه‌نویس</p>
+                        <p class="text-[13px] font-bold text-gray-900 dark:text-gray-50">سینا کریمی</p>
+                        <p class="text-[11px] text-gray-500 dark:text-gray-400">برنامه‌نویس</p>
                     </div>
                 </div>
             </div>
@@ -598,8 +492,8 @@
     <div class="mx-auto max-w-7xl px-4 py-10 mb-5" dir="rtl">
         <div class="mb-6 flex items-start justify-between">
             <div>
-                <h3 class="text-2xl font-bold text-gray-900">آخرین مقالات</h3>
-                <h6 class="mt-1 text-sm text-gray-500">تازه‌ترین مطالب آموزشی و راهنمای خرید را بخوانید</h6>
+                <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-50">آخرین مقالات</h3>
+                <h6 class="mt-1 text-sm text-gray-500 dark:text-gray-400">تازه‌ترین مطالب آموزشی و راهنمای خرید را بخوانید</h6>
             </div>
             <a href="#"
                 class="flex items-center gap-1 rounded-md border border-[#62D0B6] px-4 py-2 text-sm text-[#62D0B6] transition hover:bg-[#62D0B6] hover:text-white">
@@ -615,15 +509,15 @@
                 <div class="relative overflow-hidden rounded-md">
                     <img src="./assets/img/article1.png" alt="انتخاب هدفون بلوتوثی"
                         class="h-52 w-full object-cover transition duration-300 group-hover:scale-105">
-                    <div class="absolute right-3 top-3 rounded bg-white px-2.5 py-1 text-center leading-tight shadow">
-                        <span class="block text-base font-bold text-gray-900">۱۸</span>
-                        <span class="block text-[10px] text-gray-500">آبان</span>
+                    <div class="absolute right-3 top-3 rounded bg-white dark:bg-[#1b1c21] px-2.5 py-1 text-center leading-tight shadow">
+                        <span class="block text-base font-bold text-gray-900 dark:text-gray-50">۱۸</span>
+                        <span class="block text-[10px] text-gray-500 dark:text-gray-400">آبان</span>
                     </div>
                 </div>
-                <h4 class="text-sm font-bold text-gray-900 transition group-hover:text-[#62D0B6]">چطور بهترین
+                <h4 class="text-sm font-bold text-gray-900 dark:text-gray-50 transition group-hover:text-[#62D0B6]">چطور بهترین
                     هدفون
                     بلوتوثی را انتخاب کنیم؟</h4>
-                <p class="text-[12px] leading-6 text-gray-500">
+                <p class="text-[12px] leading-6 text-gray-500 dark:text-gray-400">
                     نویز کنسلینگ، عمر باتری، کیفیت میکروفون و راحتی هنگام استفاده؛ مهم‌ترین معیارهایی که قبل از
                     خرید
                     هدفون باید بررسی کنید.
@@ -635,15 +529,15 @@
                 <div class="relative overflow-hidden rounded-md">
                     <img src="./assets/img/article2.png" alt="راهنمای خرید گوشی موبایل"
                         class="h-52 w-full object-cover transition duration-300 group-hover:scale-105">
-                    <div class="absolute right-3 top-3 rounded bg-white px-2.5 py-1 text-center leading-tight shadow">
-                        <span class="block text-base font-bold text-gray-900">۲۵</span>
-                        <span class="block text-[10px] text-gray-500">آبان</span>
+                    <div class="absolute right-3 top-3 rounded bg-white dark:bg-[#1b1c21] px-2.5 py-1 text-center leading-tight shadow">
+                        <span class="block text-base font-bold text-gray-900 dark:text-gray-50">۲۵</span>
+                        <span class="block text-[10px] text-gray-500 dark:text-gray-400">آبان</span>
                     </div>
                 </div>
-                <h4 class="text-sm font-bold text-gray-900 transition group-hover:text-[#62D0B6]">راهنمای خرید
+                <h4 class="text-sm font-bold text-gray-900 dark:text-gray-50 transition group-hover:text-[#62D0B6]">راهنمای خرید
                     گوشی
                     موبایل برای هر بودجه</h4>
-                <p class="text-[12px] leading-6 text-gray-500">
+                <p class="text-[12px] leading-6 text-gray-500 dark:text-gray-400">
                     از گوشی‌های اقتصادی تا پرچم‌دارها؛ با مقایسه‌ی رم، حافظه و دوربین، گوشی مناسب خودتان را
                     راحت‌تر پیدا
                     کنید.
@@ -655,15 +549,15 @@
                 <div class="relative overflow-hidden rounded-md">
                     <img src="./assets/img/article3.png" alt="افزایش عمر باتری لپ‌تاپ"
                         class="h-52 w-full object-cover transition duration-300 group-hover:scale-105">
-                    <div class="absolute right-3 top-3 rounded bg-white px-2.5 py-1 text-center leading-tight shadow">
-                        <span class="block text-base font-bold text-gray-900">۳</span>
-                        <span class="block text-[10px] text-gray-500">آذر</span>
+                    <div class="absolute right-3 top-3 rounded bg-white dark:bg-[#1b1c21] px-2.5 py-1 text-center leading-tight shadow">
+                        <span class="block text-base font-bold text-gray-900 dark:text-gray-50">۳</span>
+                        <span class="block text-[10px] text-gray-500 dark:text-gray-400">آذر</span>
                     </div>
                 </div>
-                <h4 class="text-sm font-bold text-gray-900 transition group-hover:text-[#62D0B6]">۵ نکته برای
+                <h4 class="text-sm font-bold text-gray-900 dark:text-gray-50 transition group-hover:text-[#62D0B6]">۵ نکته برای
                     افزایش عمر
                     باتری لپ‌تاپ</h4>
-                <p class="text-[12px] leading-6 text-gray-500">
+                <p class="text-[12px] leading-6 text-gray-500 dark:text-gray-400">
                     با چند تغییر ساده در تنظیمات و نحوه‌ی شارژ، می‌توانید سال‌ها بیشتر از باتری لپ‌تاپ خود
                     استفاده کنید.
                 </p>
@@ -675,16 +569,16 @@
     <div class="mx-auto max-w-7xl px-4 py-10" dir="rtl">
         <div class="mb-6 flex items-start justify-between">
             <div>
-                <h3 class="text-2xl font-bold text-gray-900">برندهای معتبر</h3>
-                <h6 class="mt-1 text-sm text-gray-500">از میان بهترین برندهای دنیا خرید کنید</h6>
+                <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-50">برندهای معتبر</h3>
+                <h6 class="mt-1 text-sm text-gray-500 dark:text-gray-400">از میان بهترین برندهای دنیا خرید کنید</h6>
             </div>
             <div class="flex gap-2">
                 <button type="button" aria-label="قبلی"
-                    class="grid h-9 w-9 place-items-center rounded-full border border-gray-200 text-gray-500 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
+                    class="grid h-9 w-9 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
                     <i class="bi bi-chevron-right"></i>
                 </button>
                 <button type="button" aria-label="بعدی"
-                    class="grid h-9 w-9 place-items-center rounded-full border border-gray-200 text-gray-500 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
+                    class="grid h-9 w-9 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
                     <i class="bi bi-chevron-left"></i>
                 </button>
             </div>
@@ -694,27 +588,27 @@
 
 
             <a href="#"
-                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 bg-white p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
-                <img src="./assets/img/brand1.png" alt="اپل" class="max-h-10 w-auto object-contain grayscale">
+                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
+                <img src="./assets/img/brand1.png" alt="اپل" class="max-h-10 w-auto object-contain grayscale dark:invert">
             </a>
             <a href="#"
-                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 bg-white p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
-                <img src="./assets/img/brand2.png" alt="سامسونگ" class="max-h-10 w-auto object-contain grayscale">
-            </a>
-
-            <a href="#"
-                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 bg-white p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
-                <img src="./assets/img/brand3.png" alt="" class="max-h-10 w-auto object-contain grayscale">
+                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
+                <img src="./assets/img/brand2.png" alt="سامسونگ" class="max-h-10 w-auto object-contain grayscale dark:invert">
             </a>
 
             <a href="#"
-                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 bg-white p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
-                <img src="./assets/img/brand4.png" alt="" class="max-h-10 w-auto object-contain grayscale">
+                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
+                <img src="./assets/img/brand3.png" alt="" class="max-h-10 w-auto object-contain grayscale dark:invert">
             </a>
 
             <a href="#"
-                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 bg-white p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
-                <img src="./assets/img/brand4.png" alt="" class="max-h-10 w-auto object-contain grayscale">
+                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
+                <img src="./assets/img/brand4.png" alt="" class="max-h-10 w-auto object-contain grayscale dark:invert">
+            </a>
+
+            <a href="#"
+                class="flex h-20 w-[calc(50%-12px)] items-center justify-center rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] p-4 transition hover:border-[#62D0B6] md:w-[calc(33.333%-16px)] lg:w-[calc(20%-19.2px)]">
+                <img src="./assets/img/brand4.png" alt="" class="max-h-10 w-auto object-contain grayscale dark:invert">
             </a>
 
         </div>
@@ -723,28 +617,28 @@
     <!-- start footer -->
     <footer dir="rtl" class="mt-10 w-full">
 
-        <div class="bg-[#F8F8F8]">
+        <div class="bg-[#F8F8F8] dark:bg-[#23242a]">
             <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-4 py-8">
 
                 <div class="flex items-center gap-4">
                     <span
-                        class="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-[#DDF2EC] text-2xl text-[#62D0B6]">
+                        class="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-[#DDF2EC] dark:bg-[#1f3a33] text-2xl text-[#62D0B6]">
                         <i class="bi bi-envelope"></i>
                     </span>
                     <div>
-                        <h4 class="text-base font-bold text-gray-900">عضویت در خبرنامه</h4>
-                        <p class="mt-1 text-[12px] text-gray-500">با عضویت در خبرنامه، ۱۰٪ تخفیف خرید بعدی را
+                        <h4 class="text-base font-bold text-gray-900 dark:text-gray-50">عضویت در خبرنامه</h4>
+                        <p class="mt-1 text-[12px] text-gray-500 dark:text-gray-400">با عضویت در خبرنامه، ۱۰٪ تخفیف خرید بعدی را
                             هدیه
                             بگیرید</p>
                     </div>
                 </div>
 
                 <div class="w-full md:w-auto md:max-w-md md:flex-1">
-                    <p class="mb-2 text-[11px] text-gray-500">هر زمان که بخواهید می‌توانید اشتراک را لغو کنید
+                    <p class="mb-2 text-[11px] text-gray-500 dark:text-gray-400">هر زمان که بخواهید می‌توانید اشتراک را لغو کنید
                     </p>
                     <div class="flex">
                         <input type="email" placeholder="ایمیل خود را وارد کنید"
-                            class="h-10 flex-1 rounded-r-md border border-gray-200 bg-white px-3 text-sm outline-none focus:border-[#62D0B6]">
+                            class="h-10 flex-1 rounded-r-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] px-3 text-sm outline-none focus:border-[#62D0B6]">
                         <button type="button" class="h-10 rounded-l-md bg-[#62D0B6] px-5 text-sm text-white">
                             عضویت
                         </button>
@@ -752,7 +646,7 @@
                 </div>
 
                 <div>
-                    <p class="mb-2 text-[12px] font-bold text-gray-900">اپلیکیشن موبایل</p>
+                    <p class="mb-2 text-[12px] font-bold text-gray-900 dark:text-gray-50">اپلیکیشن موبایل</p>
                     <div class="flex gap-2">
                         <a href="#"
                             class="flex items-center gap-2 rounded-md bg-gray-900 px-3 py-1.5 text-white transition hover:bg-black">
@@ -772,11 +666,11 @@
             </div>
         </div>
 
-        <div class="bg-white text-gray-500">
+        <div class="bg-white dark:bg-[#1b1c21] text-gray-500 dark:text-gray-400">
             <div class="mx-auto flex max-w-7xl flex-wrap gap-8 px-4 py-10 lg:flex-nowrap lg:justify-between">
 
                 <nav class="flex w-full flex-col items-start gap-2 lg:w-1/3">
-                    <h6 class="footer-title text-gray-900!">درباره‌ی ما</h6>
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">درباره‌ی ما</h6>
                     <p class="text-[12px] leading-7">
                         ما یک فروشگاه اینترنتی لوازم دیجیتال هستیم و موبایل، لپ‌تاپ، هدفون و دوربین مداربسته را
                         با ضمانت
@@ -784,21 +678,21 @@
                     </p>
                 </nav>
                 <nav class="flex w-[calc(50%-16px)] flex-col items-start gap-2 text-[12px] lg:w-auto">
-                    <h6 class="footer-title text-gray-900!">حساب کاربری</h6>
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">حساب کاربری</h6>
                     <a href="#" class="link link-hover hover:text-[#62D0B6]">حساب من</a>
                     <a href="#" class="link link-hover hover:text-[#62D0B6]">سفارش‌های من</a>
                     <a href="#" class="link link-hover hover:text-[#62D0B6]">علاقه‌مندی‌ها</a>
                     <a href="#" class="link link-hover hover:text-[#62D0B6]">سبد خرید</a>
                 </nav>
                 <nav class="flex w-[calc(50%-16px)] flex-col items-start gap-2 text-[12px] lg:w-auto">
-                    <h6 class="footer-title text-gray-900!">لینک‌های مهم</h6>
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">لینک‌های مهم</h6>
                     <a href="#" class="link link-hover hover:text-[#62D0B6]">درباره‌ی ما</a>
                     <a href="#" class="link link-hover hover:text-[#62D0B6]">حریم خصوصی</a>
                     <a href="#" class="link link-hover hover:text-[#62D0B6]">قوانین و مقررات</a>
                     <a href="#" class="link link-hover hover:text-[#62D0B6]">پشتیبانی</a>
                 </nav>
                 <nav class="flex w-[calc(50%-16px)] flex-col items-start gap-2 text-[12px] lg:w-auto">
-                    <h6 class="footer-title text-gray-900!">تماس با ما</h6>
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">تماس با ما</h6>
                     <a href="#" class="link link-hover flex items-center gap-2 hover:text-[#62D0B6]">
                         <i class="bi bi-whatsapp text-[#62D0B6]"></i>
                         <span dir="ltr">۰۹۱۲ ۳۸۹ ۷۸۸۹</span>
@@ -813,19 +707,19 @@
                     </a>
                 </nav>
                 <nav class="flex w-[calc(50%-16px)] flex-col items-start gap-2 lg:w-auto">
-                    <h6 class="footer-title text-gray-900!">ما را دنبال کنید</h6>
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">ما را دنبال کنید</h6>
                     <div class="flex gap-2">
                         <a href="#" aria-label="اینستاگرام"
-                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
+                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
                                 class="bi bi-instagram"></i></a>
                         <a href="#" aria-label="تلگرام"
-                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
+                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
                                 class="bi bi-telegram"></i></a>
                         <a href="#" aria-label="ایکس"
-                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
+                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
                                 class="bi bi-twitter-x"></i></a>
                         <a href="#" aria-label="فیس‌بوک"
-                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
+                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
                                 class="bi bi-facebook"></i></a>
                     </div>
                 </nav>
@@ -844,6 +738,7 @@
 
     <!-- end footer -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="./main.js"></script>
 </body>
 
