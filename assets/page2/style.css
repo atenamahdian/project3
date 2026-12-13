@@ -1,0 +1,8 @@
+@font-face {
+    font-family: vazir;
+    src: url(./assets/font/Vazirmatn-Regular.woff2);
+}
+*{
+    font-family: vazir;
+
+}

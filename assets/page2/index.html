@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>همه محصولات</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./src/output.css">
+    <script>
+        (function () {
+            try {
+                document.documentElement.setAttribute("data-theme", localStorage.getItem("theme") || "light");
+            } catch (e) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+</head>
+
+<body dir="rtl" class="dark:bg-[#121317] dark:text-gray-200">
+    <!-- start submenu -->
+    <div class="menucontainer w-full h-12.5 bg-[#f8f8f8] dark:bg-[#23242a] flex items-center justify-around">
+        <div class="right ">
+            <div class="flex items-center gap-4 text-gray-400">
+
+                <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-telephone text-[#62D0B6]" viewBox="0 0 16 16">
+                        <path
+                            d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
+                    </svg> <span dir="ltr">+966556754472</span>
+                </div>
+
+                <div class="divider divider-horizontal m-0"></div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-envelope text-[#62D0B6]" viewBox="0 0 16 16">
+                    <path
+                        d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                </svg>
+                <span>support@salla.sa</span>
+
+            </div>
+        </div>
+        <div class="left">
+            <nav class="flex items-center">
+                <ul class=" flex items-center justify-evenly gap-5">
+                    <li class="pl-4 border-l border-gray-300 dark:border-gray-600 text-gray-500 dark:text-gray-400 text-[14px]"><a href="">موارد دلخواه</a></li>
+                    <li class="pl-4 border-l border-gray-300 dark:border-gray-600 text-gray-500 dark:text-gray-400 text-[14px]"><a href="">تعویض یا مرجوع</a>
+                    </li>
+                    <li class="text-gray-500 dark:text-gray-400 text-[14px]"><a href="">تماس با ما</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <!-- end submenu -->
+    <!-- start topbar -->
+    <div class="mx-auto grid w-full max-w-7xl grid-cols-3 items-center gap-4 px-4 py-4">
+
+        <div class="flex items-center justify-start">
+            <button type="button" aria-label="تغییر تم" title="تغییر تم"
+                class="js-theme grid h-10 w-10 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 transition hover:border-[#62D0B6] hover:text-[#62D0B6]">
+                <i class="bi bi-moon-stars-fill"></i>
+            </button>
+        </div>
+
+        <div class="relative">
+            <input type="text" placeholder="جست و جو..."
+                class="search h-10 w-full rounded-md border border-gray-200 dark:border-gray-700 bg-[#f8f8f8] dark:bg-[#23242a] pe-4 ps-10 text-sm outline-none focus:border-[#62D0B6]">
+            <i class="bi bi-search absolute inset-e-3 top-1/2 -translate-y-1/2 text-gray-400"></i>
+        </div>
+
+        <div class="flex items-center justify-end gap-3">
+            <span class="text-sm font-medium text-gray-800 dark:text-white">علی رضایی</span>
+            <img src="./assets/img/Ellipse 1.png" alt="پروفایل"
+                class="h-10 w-10 rounded-full border border-gray-200 dark:border-gray-700 object-cover">
+        </div>
+
+    </div>
+    <!-- end topbar -->
+    <div class="navbar relative z-50 justify-center bg-[#1A191E] text-white shadow-sm"></div>
+
+    <main class="mx-auto max-w-7xl px-4 py-6">
+        <div class="breadcrumbs text-xs text-gray-500 dark:text-gray-400">
+            <ul>
+                <li><a href="index.html" class="text-[#62D0B6]">خانه</a></li>
+                <li>همه محصولات</li>
+            </ul>
+        </div>
+
+        <div class="mt-4 flex flex-col gap-6 lg:flex-row">
+
+            <aside class="w-full shrink-0 lg:w-64">
+                <div class="rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] p-2">
+                    <div class="collapse collapse-arrow">
+                        <input type="checkbox" checked>
+                        <div class="collapse-title font-bold text-gray-900 dark:text-gray-50">دسته‌بندی</div>
+                        <div class="collapse-content"><div class="categories flex flex-col"></div></div>
+                    </div>
+                    <div class="collapse collapse-arrow border-t border-gray-200 dark:border-gray-700">
+                        <input type="checkbox">
+                        <div class="collapse-title font-bold text-gray-900 dark:text-gray-50">برند</div>
+                        <div class="collapse-content text-xs text-gray-500">برندی ثبت نشده است.</div>
+                    </div>
+                    <div class="collapse collapse-arrow border-t border-gray-200 dark:border-gray-700">
+                        <input type="checkbox">
+                        <div class="collapse-title font-bold text-gray-900 dark:text-gray-50">قیمت (تومان)</div>
+                        <div class="collapse-content flex gap-2">
+                            <input type="text" inputmode="numeric" placeholder="از" class="pmin input input-sm w-full dark:bg-[#23242a]">
+                            <input type="text" inputmode="numeric" placeholder="تا" class="pmax input input-sm w-full dark:bg-[#23242a]">
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow border-t border-gray-200 dark:border-gray-700">
+                        <input type="checkbox">
+                        <div class="collapse-title font-bold text-gray-900 dark:text-gray-50">رنگ</div>
+                        <div class="collapse-content flex gap-2">
+                            <span class="h-6 w-6 rounded-full border border-gray-300 bg-black"></span>
+                            <span class="h-6 w-6 rounded-full border border-gray-300 bg-white"></span>
+                            <span class="h-6 w-6 rounded-full border border-gray-300 bg-blue-500"></span>
+                            <span class="h-6 w-6 rounded-full border border-gray-300 bg-red-500"></span>
+                        </div>
+                    </div>
+                    <div class="collapse collapse-arrow border-t border-gray-200 dark:border-gray-700">
+                        <input type="checkbox">
+                        <div class="collapse-title font-bold text-gray-900 dark:text-gray-50">امتیاز</div>
+                        <div class="collapse-content text-yellow-400">★★★★★ <span class="text-xs text-gray-500">و بالاتر</span></div>
+                    </div>
+                    <button type="button" class="js-reset mt-2 h-10 w-full rounded-md border border-gray-300 dark:border-gray-600 text-sm text-gray-700 dark:text-gray-300 hover:border-[#62D0B6] hover:text-[#62D0B6]">بازنشانی فیلترها</button>
+                </div>
+
+                <div class="banner mt-4"></div>
+            </aside>
+
+            <!-- content -->
+            <section class="min-w-0 flex-1">
+                <div class="flex items-center justify-between rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] px-4 py-2 text-sm">
+                    <div class="flex items-center gap-3">
+                        <label class="flex items-center gap-2 text-gray-500 dark:text-gray-400">
+                            مرتب‌سازی:
+                            <select class="sort select select-sm dark:bg-[#23242a]">
+                                <option value="default">پیش‌فرض</option>
+                                <option value="price-desc">قیمت: زیاد به کم</option>
+                                <option value="price-asc">قیمت: کم به زیاد</option>
+                            </select>
+                        </label>
+                        <span class="count text-xs text-gray-400"></span>
+                    </div>
+                    <div class="flex gap-2">
+                        <button type="button" data-view="list" aria-label="نمایش لیستی" class="js-view grid h-8 w-8 place-items-center rounded-md text-gray-400"><i class="bi bi-list-ul"></i></button>
+                        <button type="button" data-view="grid" aria-label="نمایش شبکه‌ای" class="js-view grid h-8 w-8 place-items-center rounded-md text-gray-400"><i class="bi bi-grid-3x3-gap-fill"></i></button>
+                    </div>
+                </div>
+
+                <div class="productlist mt-6 flex flex-wrap gap-4"></div>
+
+                <div class="empty hidden flex-col items-center py-24 text-center">
+                    <i class="bi bi-basket text-7xl text-gray-300"></i>
+                    <h2 class="mt-4 text-lg font-bold text-gray-900 dark:text-gray-50">هنوز محصولی وجود ندارد</h2>
+                    <p class="mt-1 text-xs text-gray-500 dark:text-gray-400">جستجوی شما با هیچ محصولی مطابقت نداشت.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+    <!-- end products page -->
+
+    <!-- start footer -->
+    <footer dir="rtl" class="mt-10 w-full">
+
+        <div class="bg-[#F8F8F8] dark:bg-[#23242a]">
+            <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-4 py-8">
+
+                <div class="flex items-center gap-4">
+                    <span
+                        class="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-[#DDF2EC] dark:bg-[#1f3a33] text-2xl text-[#62D0B6]">
+                        <i class="bi bi-envelope"></i>
+                    </span>
+                    <div>
+                        <h4 class="text-base font-bold text-gray-900 dark:text-gray-50">عضویت در خبرنامه</h4>
+                        <p class="mt-1 text-[12px] text-gray-500 dark:text-gray-400">با عضویت در خبرنامه، ۱۰٪ تخفیف خرید بعدی را
+                            هدیه
+                            بگیرید</p>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-auto md:max-w-md md:flex-1">
+                    <p class="mb-2 text-[11px] text-gray-500 dark:text-gray-400">هر زمان که بخواهید می‌توانید اشتراک را لغو کنید
+                    </p>
+                    <div class="flex">
+                        <input type="email" placeholder="ایمیل خود را وارد کنید"
+                            class="h-10 flex-1 rounded-r-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] px-3 text-sm outline-none focus:border-[#62D0B6]">
+                        <button type="button" class="h-10 rounded-l-md bg-[#62D0B6] px-5 text-sm text-white">
+                            عضویت
+                        </button>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="mb-2 text-[12px] font-bold text-gray-900 dark:text-gray-50">اپلیکیشن موبایل</p>
+                    <div class="flex gap-2">
+                        <a href="#"
+                            class="flex items-center gap-2 rounded-md bg-gray-900 px-3 py-1.5 text-white transition hover:bg-black">
+                            <i class="bi bi-apple text-xl"></i>
+                            <span class="text-[11px] leading-tight">دانلود از<br><b class="text-xs">اپ
+                                    استور</b></span>
+                        </a>
+                        <a href="#"
+                            class="flex items-center gap-2 rounded-md bg-gray-900 px-3 py-1.5 text-white transition hover:bg-black">
+                            <i class="bi bi-google-play text-lg"></i>
+                            <span class="text-[11px] leading-tight">دریافت از<br><b class="text-xs">گوگل
+                                    پلی</b></span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="bg-white dark:bg-[#1b1c21] text-gray-500 dark:text-gray-400">
+            <div class="mx-auto flex max-w-7xl flex-wrap gap-8 px-4 py-10 lg:flex-nowrap lg:justify-between">
+
+                <nav class="flex w-full flex-col items-start gap-2 lg:w-1/3">
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">درباره‌ی ما</h6>
+                    <p class="text-[12px] leading-7">
+                        ما یک فروشگاه اینترنتی لوازم دیجیتال هستیم و موبایل، لپ‌تاپ، هدفون و دوربین مداربسته را
+                        با ضمانت
+                        اصالت و بهترین قیمت عرضه می‌کنیم. هدف ما تجربه‌ی خریدی ساده، سریع و مطمئن برای شماست.
+                    </p>
+                </nav>
+                <nav class="flex w-[calc(50%-16px)] flex-col items-start gap-2 text-[12px] lg:w-auto">
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">حساب کاربری</h6>
+                    <a href="#" class="link link-hover hover:text-[#62D0B6]">حساب من</a>
+                    <a href="#" class="link link-hover hover:text-[#62D0B6]">سفارش‌های من</a>
+                    <a href="#" class="link link-hover hover:text-[#62D0B6]">علاقه‌مندی‌ها</a>
+                    <a href="#" class="link link-hover hover:text-[#62D0B6]">سبد خرید</a>
+                </nav>
+                <nav class="flex w-[calc(50%-16px)] flex-col items-start gap-2 text-[12px] lg:w-auto">
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">لینک‌های مهم</h6>
+                    <a href="#" class="link link-hover hover:text-[#62D0B6]">درباره‌ی ما</a>
+                    <a href="#" class="link link-hover hover:text-[#62D0B6]">حریم خصوصی</a>
+                    <a href="#" class="link link-hover hover:text-[#62D0B6]">قوانین و مقررات</a>
+                    <a href="#" class="link link-hover hover:text-[#62D0B6]">پشتیبانی</a>
+                </nav>
+                <nav class="flex w-[calc(50%-16px)] flex-col items-start gap-2 text-[12px] lg:w-auto">
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">تماس با ما</h6>
+                    <a href="#" class="link link-hover flex items-center gap-2 hover:text-[#62D0B6]">
+                        <i class="bi bi-whatsapp text-[#62D0B6]"></i>
+                        <span dir="ltr">۰۹۱۲ ۳۸۹ ۷۸۸۹</span>
+                    </a>
+                    <a href="#" class="link link-hover flex items-center gap-2 hover:text-[#62D0B6]">
+                        <i class="bi bi-telephone text-[#62D0B6]"></i>
+                        <span dir="ltr">۰۲۱ ۶۷۸۹ ۵۶۷۸</span>
+                    </a>
+                    <a href="#" class="link link-hover flex items-center gap-2 hover:text-[#62D0B6]">
+                        <i class="bi bi-envelope text-[#62D0B6]"></i>
+                        <span dir="ltr">https://salla.sa</span>
+                    </a>
+                </nav>
+                <nav class="flex w-[calc(50%-16px)] flex-col items-start gap-2 lg:w-auto">
+                    <h6 class="footer-title text-gray-900! dark:text-gray-50!">ما را دنبال کنید</h6>
+                    <div class="flex gap-2">
+                        <a href="#" aria-label="اینستاگرام"
+                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="تلگرام"
+                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
+                                class="bi bi-telegram"></i></a>
+                        <a href="#" aria-label="ایکس"
+                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
+                                class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="فیس‌بوک"
+                            class="grid h-8 w-8 place-items-center rounded-full border border-gray-200 dark:border-gray-700 text-sm transition hover:border-[#62D0B6] hover:bg-[#62D0B6] hover:text-white"><i
+                                class="bi bi-facebook"></i></a>
+                    </div>
+                </nav>
+
+            </div>
+        </div>
+
+        <div class="bg-[#1A191E] text-white">
+            <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-center px-4 py-4">
+                <p class="text-[12px] text-gray-300">تمامی حقوق این فروشگاه محفوظ است © ۱۴۰۵</p>
+            </div>
+        </div>
+
+    </footer>
+
+
+    <!-- end footer -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./main.js"></script>
+</body>
+
+</html>
