@@ -146,14 +146,13 @@ let renderProducts = (products, selector) => {
         let qty = cart[key] || 0
         container.innerHTML += `
 <div data-key="${key}" data-price="${toNumber(elem.price)}" data-old="${toNumber(elem.oldPrice)}" data-variant="small" class="group flex w-full flex-col rounded-md border border-gray-200 dark:border-gray-700 bg-white dark:bg-[#1b1c21] hover:border-[#62D0B6] sm:w-[calc(50%-8px)] lg:w-[calc(25%-12px)]">
-    <a href="#" class="relative block aspect-195/157 overflow-hidden">
-        <img src="${elem.img}" alt="" class="w-60 mx-auto p-3">
+<a href="${elem.detaild}" class="relative block aspect-195/157 overflow-hidden">        <img src="${elem.img}" alt="" class="w-60 mx-auto p-3">
         ${elem.badge ? `<span class="absolute left-2 top-2 rounded px-2 py-0.5 text-[11px] text-white ${elem.badgeColor === "green" ? "bg-[#62D0B6]" : "bg-red-500"}">${elem.badge}</span>` : ""}
     </a>
 
     <div class="flex flex-1 flex-col gap-1 px-3 pb-3 pt-4">
         <span class="text-[13px] text-[#62D0B6]">${elem.category}</span>
-        <p class="text-[13px] font-semibold text-gray-900 dark:text-gray-50">${elem.title}</p>
+        <p class="text-[13px] font-semibold text-gray-900 dark:text-gray-50"><a href="${elem.detailId}">${elem.title}</a></p>
         <p class="text-[11px] text-gray-500 dark:text-gray-400">${elem.discription}</p>
         <div class="mt-auto flex items-center gap-2 pt-1">
             <span class="js-price text-sm font-bold text-red-500">${toFa(toNumber(elem.price) * (qty || 1))} تومان</span>
@@ -272,7 +271,7 @@ let renderDeals = (deals) => {
                 </div>
                 <div class="min-w-0 flex-1">
                     <a href="#" class="text-xs text-[#63d0b9]">${elem.category}</a>
-                    <h3 class="mt-1 text-base font-bold text-gray-900 dark:text-gray-50">${elem.title}</h3>
+                    <h3 class="mt-1 text-base font-bold text-gray-900 dark:text-gray-50"><a href="${elem.detailId ? "./assets/page3/index.html?id=" + elem.detailId : "#"}">${elem.title}</a></h3>
                     <p class="mt-2 text-sm text-gray-700 dark:text-gray-300">${elem.discription}</p>
                     <div class="mt-2 flex items-center gap-1 text-xs text-gray-400">
                         <span class="tracking-tighter text-yellow-400">${stars}</span>
